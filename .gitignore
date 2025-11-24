@@ -1,0 +1,41 @@
+# HFSS Project Files
+*.hfss
+*.hfssresults/
+*.aedtresults/
+*.lock
+*.autosave
+*.log
+
+# HFSS Temporary Files
+*.tmp
+*~
+
+# Results and Output
+*.csv
+*.rpt
+*.txt
+
+# Backup Files
+*.bak
+*backup*
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (if any future scripts)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
